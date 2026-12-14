@@ -1,5 +1,5 @@
-const CACHE = 'rt-v2.1';
-const FILES = ['./', './index.html', './manifest.json', './icon.png'];
+const CACHE = 'rt-v2.2';
+const FILES = ['./', './index.html', './manifest.json', './icon.png', './press-banca.png', './fichas-1.png', './fichas-2.png', './fichas-3.png', './fichas-4.png', './fichas-5.png', './fichas-6.png'];
 
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)));
